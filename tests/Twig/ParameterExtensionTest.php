@@ -57,6 +57,7 @@ class ParameterExtensionTest extends TestCase
 
     /**
      * @param non-empty-string $method
+     * @param list<mixed> $args
      */
     #[DataProvider('provideDelegationCases')]
     public function testDelegation(string $method, array $args, mixed $return): void
