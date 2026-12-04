@@ -9,6 +9,7 @@ class ParameterNotFoundException extends Exception
     public function __construct(string $key, ?string $previousKey = null)
     {
         $message = sprintf('Parameter "%s" not found', $key);
+
         if ($previousKey !== null) {
             $message .= sprintf(' (nested in "%s")', $previousKey);
         }

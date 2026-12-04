@@ -2,7 +2,12 @@
 
 namespace Danilovl\ParameterBundle\Tests\Exception;
 
-use Danilovl\ParameterBundle\Exception\{EmptyParameterKeyException, InvalidArgumentException, ParameterCastException, ParameterNotFoundException};
+use Danilovl\ParameterBundle\Exception\{
+    EmptyParameterKeyException,
+    InvalidArgumentException,
+    ParameterCastException,
+    ParameterNotFoundException
+};
 use PHPUnit\Framework\TestCase;
 
 class ExceptionTest extends TestCase

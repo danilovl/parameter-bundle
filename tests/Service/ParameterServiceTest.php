@@ -414,8 +414,10 @@ class ParameterServiceTest extends TestCase
     }
 
     #[DataProvider('provideGetWithDeepNestingDefaultValueCases')]
-    public function testGetWithDeepNestingDefaultValue(string $key, array|bool|string|int|float|UnitEnum|null $default): void
-    {
+    public function testGetWithDeepNestingDefaultValue(
+        string $key,
+        array|bool|string|int|float|UnitEnum|null $default
+    ): void {
         $value = $this->parameterService->get(
             key: $key,
             ignoreNotFound: true,
@@ -473,8 +475,11 @@ class ParameterServiceTest extends TestCase
     }
 
     #[DataProvider('provideGetWithDefaultValueCases')]
-    public function testGetWithDefaultValue(string $key, array|bool|string|int|float|UnitEnum|null $default, mixed $expectedValue): void
-    {
+    public function testGetWithDefaultValue(
+        string $key,
+        array|bool|string|int|float|UnitEnum|null $default,
+        mixed $expectedValue
+    ): void {
         $value = $this->parameterService->get(
             key: $key,
             ignoreNotFound: true,
